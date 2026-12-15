@@ -1,0 +1,81 @@
+{
+  "file_name": "volume-8-p10.pdf",
+  "num_pages": 6,
+  "total_token_count": 33664,
+  "total_chunks": 23,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1639,
+        2118
+      ],
+      "token_count": 84,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1645,
+        2122
+      ],
+      "token_count": 10430,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1629,
+        2110
+      ],
+      "token_count": 1964,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1653,
+        2129
+      ],
+      "token_count": 9801,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1629,
+        2110
+      ],
+      "token_count": 9515,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1629,
+        2110
+      ],
+      "token_count": 1870,
+      "num_chunks": 5,
+      "num_images": 0
+    }
+  ]
+}

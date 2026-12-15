@@ -1,0 +1,57 @@
+{
+  "file_name": "woollenworstedcl00beau.pdf",
+  "num_pages": 4,
+  "total_token_count": 952,
+  "total_chunks": 9,
+  "total_images": 3,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1622
+      ],
+      "token_count": 113,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1622
+      ],
+      "token_count": 165,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1622
+      ],
+      "token_count": 526,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1056,
+        1683
+      ],
+      "token_count": 148,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "file_name": "op1251356-1001_occ.pdf",
+  "num_pages": 5,
+  "total_token_count": 16564,
+  "total_chunks": 81,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1864
+      ],
+      "token_count": 297,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1821
+      ],
+      "token_count": 2297,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1679
+      ],
+      "token_count": 4323,
+      "num_chunks": 18,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1664
+      ],
+      "token_count": 3721,
+      "num_chunks": 36,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1629
+      ],
+      "token_count": 5926,
+      "num_chunks": 19,
+      "num_images": 0
+    }
+  ]
+}

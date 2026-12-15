@@ -1,0 +1,33 @@
+{
+  "file_name": "dictionaryofcali00onei.pdf",
+  "num_pages": 2,
+  "total_token_count": 131,
+  "total_chunks": 1,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1299,
+        2142
+      ],
+      "token_count": 102,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1272,
+        2139
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}

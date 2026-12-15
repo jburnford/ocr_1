@@ -1,0 +1,249 @@
+{
+  "file_name": "onwattleswattleb00ewar.pdf",
+  "num_pages": 20,
+  "total_token_count": 23067,
+  "total_chunks": 159,
+  "total_images": 5,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1320,
+        2443
+      ],
+      "token_count": 908,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 857,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1431,
+      "num_chunks": 20,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 994,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1849,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1911,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1583,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 897,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 794,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1529,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1517,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1858,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1531,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 13,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 593,
+      "num_chunks": 7,
+      "num_images": 1
+    },
+    {
+      "page_num": 14,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 591,
+      "num_chunks": 8,
+      "num_images": 1
+    },
+    {
+      "page_num": 15,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1068,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 16,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 780,
+      "num_chunks": 11,
+      "num_images": 1
+    },
+    {
+      "page_num": 17,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 1095,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 18,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2438
+      ],
+      "token_count": 558,
+      "num_chunks": 7,
+      "num_images": 1
+    },
+    {
+      "page_num": 19,
+      "page_box": [
+        0,
+        0,
+        1398,
+        2595
+      ],
+      "token_count": 723,
+      "num_chunks": 8,
+      "num_images": 1
+    }
+  ]
+}

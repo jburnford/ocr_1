@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Most of this text is dedicated to the public domain (CC0 1.0); the Leicester directories are CC BY-NC 4.0 (see LICENSES.md). Please cite the printed works by volume and page, and this release by its DOI."
+title: "Global Ghost Acres OCR 1: machine-read text of historical trade, industry and census sources"
+type: dataset
+version: "1.0.0"
+authors:
+  - family-names: Clifford
+    given-names: Jim
+    affiliation: "HGIS Lab, University of Saskatchewan"
+repository-code: "https://github.com/jburnford/ocr_1"
+url: "https://jimclifford.ca/spark-drive-archive/"
+license: CC0-1.0
+keywords:
+  - OCR
+  - historical sources
+  - British Empire
+  - trade
+  - industry
+  - census

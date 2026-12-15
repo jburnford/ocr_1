@@ -1,0 +1,249 @@
+{
+  "file_name": "po_london_1895_p3_commercial.pdf",
+  "num_pages": 20,
+  "total_token_count": 97386,
+  "total_chunks": 90,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 5003,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4709,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4845,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 5133,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4716,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4745,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 5098,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 5297,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4869,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4838,
+      "num_chunks": 7,
+      "num_images": 1
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 5019,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 5963,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4773,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 13,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 5170,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 14,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4772,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 15,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4763,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 16,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4830,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 17,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4758,
+      "num_chunks": 9,
+      "num_images": 1
+    },
+    {
+      "page_num": 18,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 4698,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 19,
+      "page_box": [
+        0,
+        0,
+        5733,
+        8085
+      ],
+      "token_count": 3387,
+      "num_chunks": 4,
+      "num_images": 0
+    }
+  ]
+}

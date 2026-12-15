@@ -1,0 +1,129 @@
+{
+  "file_name": "kellys_suburban_north_1896_p1_localities.pdf",
+  "num_pages": 10,
+  "total_token_count": 41561,
+  "total_chunks": 261,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 7293,
+      "num_chunks": 84,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 6348,
+      "num_chunks": 85,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 3418,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 4046,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 3408,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 3822,
+      "num_chunks": 24,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 3709,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 3460,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 3457,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        4996,
+        8173
+      ],
+      "token_count": 2600,
+      "num_chunks": 8,
+      "num_images": 0
+    }
+  ]
+}

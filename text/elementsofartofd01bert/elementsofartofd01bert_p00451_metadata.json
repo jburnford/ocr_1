@@ -1,0 +1,33 @@
+{
+  "file_name": "elementsofartofd01bert.pdf",
+  "num_pages": 2,
+  "total_token_count": 228,
+  "total_chunks": 2,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1867
+      ],
+      "token_count": 127,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1867
+      ],
+      "token_count": 101,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}
