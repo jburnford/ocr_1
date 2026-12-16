@@ -6,6 +6,8 @@ Machine-read text (Chandra 2) of the printed historical sources used by
 ontology and text claims quote these volumes by volume and page. This repository lets every quote be checked
 against the text it came from, and the scan the text came from.
 
+Browse and search the volumes at **https://jimclifford.ca/ocr_1/**.
+
 This is raw OCR: uncorrected, page by page, as the model produced it. It is a finding aid and a check on
 quotations, not an edition.
 
@@ -18,6 +20,7 @@ quotations, not an edition.
 | `manifest/census_page_map.tsv` | Census occupation volumes were read from page subsets. This maps a subset page back to the page of the original scan |
 | `text/<volume_id>/` | `<piece>.md.gz` (Markdown, pages separated by numbered rules), `<piece>_metadata.json` (pages, page sizes), and for pieces `<piece>_layout.jsonl.gz` (blocks with labels and bounding boxes, one line per page) |
 | `scripts/build_release.py` | Builds this tree from the project's OCR store |
+| `scripts/build_site.py` | Builds the landing page in `docs/` (served at jimclifford.ca/ocr_1) from the manifest |
 
 `volume_id` is the identifier of the scan where it has one: an Internet Archive item, a Statistics Norway report
 number, a Leicester Historical Directories item. Follow `source_url` to the scan.
