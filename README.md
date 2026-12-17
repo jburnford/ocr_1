@@ -17,13 +17,27 @@ quotations, not an edition.
 |---|---|
 | `manifest/volumes.tsv` | One row per OCR'd volume: identifier, title, date, the scan it was read from, pages, OCR settings and date, rights, licence, status, and where its text is |
 | `manifest/pieces.tsv` | One row per OCR output folder. Long volumes were read in 25-page pieces; `first_pdf_page` gives each piece's place in the scan |
+| `manifest/excluded.tsv` | Volumes that were read but left out of the release, with the reason |
 | `manifest/census_page_map.tsv` | Census occupation volumes were read from page subsets. This maps a subset page back to the page of the original scan |
 | `text/<volume_id>/` | `<piece>.md.gz` (Markdown, pages separated by numbered rules), `<piece>_metadata.json` (pages, page sizes), and for pieces `<piece>_layout.jsonl.gz` (blocks with labels and bounding boxes, one line per page) |
-| `scripts/build_release.py` | Builds this tree from the project's OCR store |
+| `scripts/build_release.py` | Builds this tree from the project's OCR store; `oe_backlog_meta.tsv` (titles and dates for release 2's volumes) and `excluded.tsv` are its inputs |
 | `scripts/build_site.py` | Builds the landing page in `docs/` (served at jimclifford.ca/ocr_1) from the manifest |
 
 `volume_id` is the identifier of the scan where it has one: an Internet Archive item, a Statistics Norway report
 number, a Leicester Historical Directories item. Follow `source_url` to the scan.
+
+## Releases
+
+- **1.0.0** (December 2026): 702 volumes released, 2 listed.
+- **1.1.0** (December 2026): adds 494 volumes (329,258 pages) read on Narval in 25-page pieces (group `oe_backlog`):
+  commercial dictionaries and handbooks, US, British, French, German and Austrian consular and commercial
+  reports, the *Indian Empire* and other works on India, economic botany, and trade directories. Rows for
+  release 1's volumes are unchanged. One volume was left out (see `manifest/excluded.tsv`).
+
+  Titles and dates for these volumes come from the Internet Archive item metadata (fetched 2026-12-17). The
+  Archive dates some serial volumes by the first year of the run (1847 for every *Deutsches Handels-Archiv*);
+  where the item's volume field gives a later year, that year is used, and `metadata_source` says so. Nine
+  volumes of *Das Handels-Museum* remain undated.
 
 ## Status values
 
@@ -40,6 +54,11 @@ The printed works are out of copyright. The licence of each volume's OCR text is
   Collections, Historical Directories of England & Wales (scans CC BY-NC 2.0 UK). Credit: University of
   Leicester Special Collections. Non-commercial use only. These volumes are in `text/` with that licence; see
   `LICENSES.md`.
+- **CC BY-NC 3.0** for four BioStor articles (`biostor-*`), whose scans on the Internet Archive carry that
+  licence.
+- **Open Government Licence v3.0** for *Museum of Economic Botany, Kew. Specimens distributed 1881–1901*
+  (`museumeconomicb00this`), following its scan. Credit: Royal Botanic Gardens, Kew, via the Biodiversity
+  Heritage Library.
 - **Not released**: text from vendor databases. The *Final Report on the First Census of Production of the
   United Kingdom (1907)*, Cd. 6320, was read from House of Commons Parliamentary Papers (ProQuest); it is listed,
   and the project quotes it only in short excerpts.

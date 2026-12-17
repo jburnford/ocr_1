@@ -31,7 +31,14 @@ RIGHTS = {
     "cd6320_census_of_production_1907": "proquest_excerpt_only",
     "cd6320_1912_final_report_census_of_production_1907": "proquest_excerpt_only",
 }
-LICENCE = {"open": "CC0-1.0", "leicester": "CC-BY-NC-4.0", "proquest_excerpt_only": ""}
+LICENCE = {"open": "CC0-1.0", "leicester": "CC-BY-NC-4.0", "proquest_excerpt_only": "",
+           "biostor_nc": "CC-BY-NC-3.0", "ogl": "OGL-UK-3.0"}
+RELEASED = ("open", "leicester", "biostor_nc", "ogl")
+# Release 2: text follows the scan's licence. BioStor scans are CC BY-NC 3.0; the Kew list is under the
+# Open Government Licence v3.0 (credit: Royal Botanic Gardens, Kew, via the Biodiversity Heritage Library).
+for k in ("biostor-54389", "biostor-54391", "biostor-90258", "biostor-90372"):
+    RIGHTS[k] = "biostor_nc"
+RIGHTS["museumeconomicb00this"] = "ogl"
 LEICESTER = {
     "po_london_1895_p2_street": "https://leicester.contentdm.oclc.org/digital/collection/p16445coll4/id/8845",
     "po_london_1895_p3_commercial": "https://leicester.contentdm.oclc.org/digital/collection/p16445coll4/id/8848",
@@ -51,10 +58,14 @@ LEICESTER_TITLE = {
 for k in LEICESTER:
     RIGHTS[k] = "leicester"
 
+SOURCE_OVERRIDE = {}
+
 def ia_like(v):
     return not re.match(r"^(is_\d|nos_|census1900_|roe\d|usgs_|memoriachilena_|cd6320|colonial_office_list|1882_parts)", v)
 
 def source_url(v):
+    if v in SOURCE_OVERRIDE:
+        return SOURCE_OVERRIDE[v]
     if v in LEICESTER:
         return LEICESTER[v]
     if v.startswith(("is_", "nos_")):
@@ -93,6 +104,22 @@ for d in csv.DictReader(open(tx), delimiter="\t"):
     if not m["title"]:
         m.update(title=d["title"], meta_source="textile_auxiliaries manifest")
 
+# Release 2 (2026-12-17): the Open Empire backlog read on Narval, with its own title list and a list of
+# volumes left out (modern works, licences that forbid derivatives, out of scope), each with a reason.
+HERE = Path(__file__).resolve().parent
+SKIP = {}
+ex = HERE / "excluded.tsv"
+if ex.exists():
+    for d in csv.DictReader(open(ex), delimiter="\t"):
+        SKIP[d["volume_id"]] = d["reason"]
+bm = HERE / "oe_backlog_meta.tsv"
+if bm.exists():
+    for d in csv.DictReader(open(bm), delimiter="\t"):
+        m = META.setdefault(d["volume_id"], {"title": "", "date": "", "contributor": "", "meta_source": ""})
+        m.update(title=d["title"], date=d["date"], contributor=d["contributor"], meta_source=d["meta_source"])
+        if d.get("source_url"):
+            SOURCE_OVERRIDE[d["volume_id"]] = d["source_url"]
+
 # --- walk the OCR tree -----------------------------------------------------------------------------
 def md_of(folder):
     return [p for p in folder.rglob("*.md") if p.is_file()]
@@ -106,9 +133,9 @@ for d in sorted(OCR.iterdir()):
             if p.is_dir():
                 vol = re.sub(r"^census_", "", re.sub(r"_occ_p\d{5}$", "", p.name))
                 items.append((vol, re.sub(r"^census_", "", p.name), p, "census_occupations", CONFIG_NARVAL))
-    elif d.name in ("textile_auxiliaries", "dictionaries_batch2", "leicester_directories"):
+    elif d.name in ("textile_auxiliaries", "dictionaries_batch2", "leicester_directories", "oe_backlog"):
         for p in sorted(d.iterdir()):
-            if p.is_dir():
+            if p.is_dir() and not p.name.startswith("_") and re.sub(r"_p\d{5}$", "", p.name) not in SKIP:
                 items.append((re.sub(r"_p\d{5}$", "", p.name), p.name, p, d.name, CONFIG_NARVAL))
     else:
         items.append((d.name, d.name, d, "volumes", CONFIG_TRILLIUM))
@@ -134,7 +161,7 @@ def first_pdf_page(folder):
 piece_rows, vols = [], {}
 for vol, tag, folder, group, config in items:
     rights = RIGHTS.get(vol, "open")
-    released = rights in ("open", "leicester")
+    released = rights in RELEASED
     mds = md_of(folder)
     chars = sum(p.stat().st_size for p in mds)
     mtime = max((p.stat().st_mtime for p in mds), default=0)
@@ -180,7 +207,7 @@ with open(OUT / "manifest" / "volumes.tsv", "w", newline="") as f:
         if vol in LEICESTER_TITLE:
             m.update(title=LEICESTER_TITLE[vol], contributor="University of Leicester Special Collections",
                      meta_source="oe_sources/london_directories/SOURCES.md")
-        status = "released" if v["rights"] in ("open", "leicester") else "listed_only"
+        status = "released" if v["rights"] in RELEASED else "listed_only"
         w.writerow([vol, m.get("title", ""), m.get("date", ""), m.get("year_printed", ""), m.get("contributor", ""),
                     source_url(vol), v["group"], v["pages"], v["pieces"], v["bytes"], "Chandra 2 (datalab-to/chandra-ocr-2)",
                     v["config"], ";".join(sorted(v["dates"])), v["rights"], LICENCE[v["rights"]], status,
@@ -198,5 +225,5 @@ with open(cm) as fi, open(OUT / "manifest" / "census_page_map.tsv", "w", newline
             w.writerow([d["id"] + "_occ", k[d["id"]], d["page"]])
 
 print(f"{len(vols)} volumes, {len(piece_rows)} folders; released "
-      f"{sum(v['rights'] in ('open', 'leicester') for v in vols.values())}, listed only "
-      f"{sum(v['rights'] not in ('open', 'leicester') for v in vols.values())}")
+      f"{sum(v['rights'] in RELEASED for v in vols.values())}, listed only "
+      f"{sum(v['rights'] not in RELEASED for v in vols.values())}")

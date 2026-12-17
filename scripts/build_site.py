@@ -24,10 +24,13 @@ GROUPS = {
     "textile_auxiliaries": "Dyeing, printing and textile manuals",
     "dictionaries_batch2": "Commercial dictionaries",
     "leicester_directories": "London and Kelly's directories",
+    "oe_backlog": "Commercial handbooks, consular reports and trade periodicals",
 }
 LICENCES = {
     "CC0-1.0": ("CC0 1.0", "https://creativecommons.org/publicdomain/zero/1.0/"),
     "CC-BY-NC-4.0": ("CC BY-NC 4.0", "https://creativecommons.org/licenses/by-nc/4.0/"),
+    "CC-BY-NC-3.0": ("CC BY-NC 3.0", "https://creativecommons.org/licenses/by-nc/3.0/"),
+    "OGL-UK-3.0": ("OGL 3.0", "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"),
 }
 
 
@@ -81,6 +84,8 @@ def main():
         "{{YEARS}}": f"{min(years)}–{max(years)}" if years else "",
         "{{N_CC0}}": f"{lic.get('CC0-1.0', 0):,}",
         "{{N_NC}}": f"{lic.get('CC-BY-NC-4.0', 0):,}",
+        "{{N_NC3}}": f"{lic.get('CC-BY-NC-3.0', 0):,}",
+        "{{N_OGL}}": f"{lic.get('OGL-UK-3.0', 0):,}",
         "{{N_LISTED}}": f"{sum(1 for v in vols if v['s'] != 'released'):,}",
         "{{GROUP_OPTS}}": group_opts,
         "{{REPO}}": REPO,
@@ -213,6 +218,8 @@ page can be cited by its printed number.</p>
   rights, licence and status.</dd>
   <dt><a href="manifest/pieces.tsv">pieces.tsv</a></dt>
   <dd>One row per piece, with the first scan page of each piece.</dd>
+  <dt><a href="manifest/excluded.tsv">excluded.tsv</a></dt>
+  <dd>Volumes read but left out of the release, with the reason.</dd>
   <dt><a href="manifest/census_page_map.tsv">census_page_map.tsv</a></dt>
   <dd>The census occupation volumes were read from page subsets; this maps each subset page back to the
   page of the original scan.</dd>
@@ -228,6 +235,13 @@ page can be cited by its printed number.</p>
   <dd>{{N_NC}} London and Kelly's directories, read from scans by University of Leicester Special Collections
   (Historical Directories of England &amp; Wales). Credit University of Leicester Special Collections;
   <a href="https://creativecommons.org/licenses/by-nc/4.0/">non-commercial use</a> only.</dd>
+  <dt><span class="tag nc">CC BY-NC 3.0</span></dt>
+  <dd>{{N_NC3}} BioStor articles, whose scans on the Internet Archive carry
+  <a href="https://creativecommons.org/licenses/by-nc/3.0/">CC BY-NC 3.0</a>; the text keeps that licence.</dd>
+  <dt><span class="tag nc">OGL 3.0</span></dt>
+  <dd>{{N_OGL}} Kew list (<i>Museum of Economic Botany, Kew. Specimens distributed 1881&ndash;1901</i>), whose scan is
+  under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government
+  Licence v3.0</a>. Credit Royal Botanic Gardens, Kew, via the Biodiversity Heritage Library.</dd>
   <dt><span class="tag no">Not released</span></dt>
   <dd>{{N_LISTED}} volumes read from a vendor database are listed but their text is not published.
   The project data quotes them briefly.</dd>
