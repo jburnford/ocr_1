@@ -1,0 +1,249 @@
+{
+  "file_name": "in.ernet.dli.2015.151821.pdf",
+  "num_pages": 20,
+  "total_token_count": 65401,
+  "total_chunks": 63,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1118,
+        1600
+      ],
+      "token_count": 2983,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1622
+      ],
+      "token_count": 3810,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1144,
+        1584
+      ],
+      "token_count": 2889,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1096,
+        1584
+      ],
+      "token_count": 3021,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1150,
+        1587
+      ],
+      "token_count": 3298,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1134,
+        1614
+      ],
+      "token_count": 3347,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1102,
+        1630
+      ],
+      "token_count": 3064,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1139,
+        1584
+      ],
+      "token_count": 3243,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1091,
+        1608
+      ],
+      "token_count": 3802,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1131,
+        1632
+      ],
+      "token_count": 3789,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1094,
+        1635
+      ],
+      "token_count": 3980,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1123,
+        1611
+      ],
+      "token_count": 3904,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1152,
+        1616
+      ],
+      "token_count": 3451,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 13,
+      "page_box": [
+        0,
+        0,
+        1163,
+        1632
+      ],
+      "token_count": 3223,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 14,
+      "page_box": [
+        0,
+        0,
+        1195,
+        1587
+      ],
+      "token_count": 3549,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 15,
+      "page_box": [
+        0,
+        0,
+        1136,
+        1696
+      ],
+      "token_count": 3519,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 16,
+      "page_box": [
+        0,
+        0,
+        1123,
+        1584
+      ],
+      "token_count": 3446,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 17,
+      "page_box": [
+        0,
+        0,
+        1168,
+        1672
+      ],
+      "token_count": 3879,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 18,
+      "page_box": [
+        0,
+        0,
+        1131,
+        1646
+      ],
+      "token_count": 3141,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 19,
+      "page_box": [
+        0,
+        0,
+        1059,
+        1584
+      ],
+      "token_count": 63,
+      "num_chunks": 1,
+      "num_images": 0
+    }
+  ]
+}

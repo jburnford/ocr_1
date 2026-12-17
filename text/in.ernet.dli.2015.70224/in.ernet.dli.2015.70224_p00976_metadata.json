@@ -1,0 +1,309 @@
+{
+  "file_name": "in.ernet.dli.2015.70224.pdf",
+  "num_pages": 25,
+  "total_token_count": 40489,
+  "total_chunks": 253,
+  "total_images": 27,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1232,
+        1842
+      ],
+      "token_count": 1906,
+      "num_chunks": 11,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1259,
+        1858
+      ],
+      "token_count": 1866,
+      "num_chunks": 13,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1248,
+        1853
+      ],
+      "token_count": 1806,
+      "num_chunks": 13,
+      "num_images": 1
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1263,
+        1860
+      ],
+      "token_count": 2033,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1205,
+        1808
+      ],
+      "token_count": 1810,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1249,
+        1829
+      ],
+      "token_count": 1751,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1272,
+        1840
+      ],
+      "token_count": 1550,
+      "num_chunks": 11,
+      "num_images": 1
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1249,
+        1828
+      ],
+      "token_count": 1581,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1259,
+        1832
+      ],
+      "token_count": 1768,
+      "num_chunks": 12,
+      "num_images": 1
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1238,
+        1821
+      ],
+      "token_count": 809,
+      "num_chunks": 9,
+      "num_images": 2
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1243,
+        1821
+      ],
+      "token_count": 642,
+      "num_chunks": 8,
+      "num_images": 2
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1366,
+        1903
+      ],
+      "token_count": 607,
+      "num_chunks": 8,
+      "num_images": 2
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1265,
+        1837
+      ],
+      "token_count": 1492,
+      "num_chunks": 10,
+      "num_images": 2
+    },
+    {
+      "page_num": 13,
+      "page_box": [
+        0,
+        0,
+        1240,
+        1821
+      ],
+      "token_count": 1435,
+      "num_chunks": 8,
+      "num_images": 1
+    },
+    {
+      "page_num": 14,
+      "page_box": [
+        0,
+        0,
+        1240,
+        1821
+      ],
+      "token_count": 1316,
+      "num_chunks": 11,
+      "num_images": 2
+    },
+    {
+      "page_num": 15,
+      "page_box": [
+        0,
+        0,
+        1252,
+        1830
+      ],
+      "token_count": 1922,
+      "num_chunks": 13,
+      "num_images": 3
+    },
+    {
+      "page_num": 16,
+      "page_box": [
+        0,
+        0,
+        1269,
+        1840
+      ],
+      "token_count": 1749,
+      "num_chunks": 17,
+      "num_images": 3
+    },
+    {
+      "page_num": 17,
+      "page_box": [
+        0,
+        0,
+        1240,
+        1821
+      ],
+      "token_count": 2160,
+      "num_chunks": 9,
+      "num_images": 1
+    },
+    {
+      "page_num": 18,
+      "page_box": [
+        0,
+        0,
+        1268,
+        1841
+      ],
+      "token_count": 1845,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 19,
+      "page_box": [
+        0,
+        0,
+        1246,
+        1826
+      ],
+      "token_count": 1685,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 20,
+      "page_box": [
+        0,
+        0,
+        1256,
+        1833
+      ],
+      "token_count": 1533,
+      "num_chunks": 10,
+      "num_images": 2
+    },
+    {
+      "page_num": 21,
+      "page_box": [
+        0,
+        0,
+        1238,
+        1821
+      ],
+      "token_count": 1957,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 22,
+      "page_box": [
+        0,
+        0,
+        1259,
+        1835
+      ],
+      "token_count": 1682,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 23,
+      "page_box": [
+        0,
+        0,
+        1238,
+        1821
+      ],
+      "token_count": 1435,
+      "num_chunks": 11,
+      "num_images": 2
+    },
+    {
+      "page_num": 24,
+      "page_box": [
+        0,
+        0,
+        1252,
+        1832
+      ],
+      "token_count": 2149,
+      "num_chunks": 11,
+      "num_images": 0
+    }
+  ]
+}

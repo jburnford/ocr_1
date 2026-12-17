@@ -1,0 +1,141 @@
+{
+  "file_name": "handelsarchivsa18riumgoog.pdf",
+  "num_pages": 11,
+  "total_token_count": 36094,
+  "total_chunks": 52,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1602,
+        1920
+      ],
+      "token_count": 4593,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1602,
+        1920
+      ],
+      "token_count": 5086,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1602,
+        1920
+      ],
+      "token_count": 3865,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1602,
+        1920
+      ],
+      "token_count": 5025,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1602,
+        1920
+      ],
+      "token_count": 5384,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1602,
+        1920
+      ],
+      "token_count": 5191,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1614,
+        1924
+      ],
+      "token_count": 6809,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1602,
+        1920
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1602,
+        1920
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1602,
+        1920
+      ],
+      "token_count": 35,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1675,
+        2182
+      ],
+      "token_count": 48,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

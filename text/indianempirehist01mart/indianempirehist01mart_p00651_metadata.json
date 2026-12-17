@@ -1,0 +1,33 @@
+{
+  "file_name": "indianempirehist01mart.pdf",
+  "num_pages": 2,
+  "total_token_count": 409,
+  "total_chunks": 2,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1226,
+        1966
+      ],
+      "token_count": 194,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1316,
+        2028
+      ],
+      "token_count": 215,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

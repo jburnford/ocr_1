@@ -1,0 +1,249 @@
+{
+  "file_name": "in.ernet.dli.2015.164414.pdf",
+  "num_pages": 20,
+  "total_token_count": 20282,
+  "total_chunks": 271,
+  "total_images": 11,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1390,
+        2011
+      ],
+      "token_count": 2419,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1408,
+        1843
+      ],
+      "token_count": 1019,
+      "num_chunks": 20,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1518,
+        1939
+      ],
+      "token_count": 1368,
+      "num_chunks": 22,
+      "num_images": 2
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1390,
+        1875
+      ],
+      "token_count": 1362,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1496,
+        1966
+      ],
+      "token_count": 1756,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1536,
+        1974
+      ],
+      "token_count": 602,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1515,
+        1955
+      ],
+      "token_count": 697,
+      "num_chunks": 13,
+      "num_images": 1
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1390,
+        1899
+      ],
+      "token_count": 2321,
+      "num_chunks": 37,
+      "num_images": 2
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1392,
+        1848
+      ],
+      "token_count": 691,
+      "num_chunks": 12,
+      "num_images": 1
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1392,
+        1880
+      ],
+      "token_count": 726,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1403,
+        1883
+      ],
+      "token_count": 1314,
+      "num_chunks": 24,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1398,
+        1806
+      ],
+      "token_count": 706,
+      "num_chunks": 9,
+      "num_images": 1
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1991
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 13,
+      "page_box": [
+        0,
+        0,
+        1403,
+        1883
+      ],
+      "token_count": 1484,
+      "num_chunks": 28,
+      "num_images": 1
+    },
+    {
+      "page_num": 14,
+      "page_box": [
+        0,
+        0,
+        1422,
+        1880
+      ],
+      "token_count": 826,
+      "num_chunks": 16,
+      "num_images": 0
+    },
+    {
+      "page_num": 15,
+      "page_box": [
+        0,
+        0,
+        1387,
+        1894
+      ],
+      "token_count": 635,
+      "num_chunks": 12,
+      "num_images": 2
+    },
+    {
+      "page_num": 16,
+      "page_box": [
+        0,
+        0,
+        1411,
+        1888
+      ],
+      "token_count": 1176,
+      "num_chunks": 23,
+      "num_images": 0
+    },
+    {
+      "page_num": 17,
+      "page_box": [
+        0,
+        0,
+        1398,
+        1883
+      ],
+      "token_count": 544,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 18,
+      "page_box": [
+        0,
+        0,
+        1504,
+        1995
+      ],
+      "token_count": 493,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 19,
+      "page_box": [
+        0,
+        0,
+        1024,
+        2283
+      ],
+      "token_count": 114,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

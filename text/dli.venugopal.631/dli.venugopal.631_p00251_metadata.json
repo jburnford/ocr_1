@@ -1,0 +1,129 @@
+{
+  "file_name": "dli.venugopal.631.pdf",
+  "num_pages": 10,
+  "total_token_count": 14701,
+  "total_chunks": 82,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 2004,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 1547,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 1576,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 1282,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 1244,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 1367,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 1404,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 1377,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 1628,
+      "num_chunks": 14,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1250,
+        2039
+      ],
+      "token_count": 1272,
+      "num_chunks": 8,
+      "num_images": 0
+    }
+  ]
+}

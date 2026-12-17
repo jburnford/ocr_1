@@ -1,0 +1,165 @@
+{
+  "file_name": "india.history.resource.87000.pdf",
+  "num_pages": 13,
+  "total_token_count": 16547,
+  "total_chunks": 148,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 1557,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 1531,
+      "num_chunks": 16,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 1529,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 1545,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 1143,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 1800,
+      "num_chunks": 24,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 2368,
+      "num_chunks": 35,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 2815,
+      "num_chunks": 47,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 1813,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 134,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 41,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1088,
+        1792
+      ],
+      "token_count": 101,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1043,
+        1792
+      ],
+      "token_count": 170,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

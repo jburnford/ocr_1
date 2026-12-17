@@ -1,0 +1,81 @@
+{
+  "file_name": "handelsarchivsa14riumgoog.pdf",
+  "num_pages": 6,
+  "total_token_count": 7635,
+  "total_chunks": 97,
+  "total_images": 14,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1798,
+        2246
+      ],
+      "token_count": 2552,
+      "num_chunks": 35,
+      "num_images": 4
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1798,
+        2246
+      ],
+      "token_count": 2822,
+      "num_chunks": 22,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1798,
+        2246
+      ],
+      "token_count": 2129,
+      "num_chunks": 39,
+      "num_images": 9
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1798,
+        2246
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1798,
+        2246
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1798,
+        2246
+      ],
+      "token_count": 74,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

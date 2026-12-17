@@ -1,0 +1,81 @@
+{
+  "file_name": "karlandreesgeog01sieggoog.pdf",
+  "num_pages": 6,
+  "total_token_count": 1729,
+  "total_chunks": 20,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1240,
+        1830
+      ],
+      "token_count": 847,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1240,
+        1830
+      ],
+      "token_count": 332,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1240,
+        1830
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1240,
+        1830
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1240,
+        1830
+      ],
+      "token_count": 305,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1240,
+        1830
+      ],
+      "token_count": 165,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

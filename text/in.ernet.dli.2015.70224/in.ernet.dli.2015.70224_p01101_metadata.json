@@ -1,0 +1,81 @@
+{
+  "file_name": "in.ernet.dli.2015.70224.pdf",
+  "num_pages": 6,
+  "total_token_count": 5369,
+  "total_chunks": 33,
+  "total_images": 3,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1156,
+        1897
+      ],
+      "token_count": 1609,
+      "num_chunks": 10,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1185,
+        1895
+      ],
+      "token_count": 1656,
+      "num_chunks": 13,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1174,
+        1877
+      ],
+      "token_count": 1887,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1122,
+        1877
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1223,
+        1865
+      ],
+      "token_count": 79,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1085,
+        1865
+      ],
+      "token_count": 109,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

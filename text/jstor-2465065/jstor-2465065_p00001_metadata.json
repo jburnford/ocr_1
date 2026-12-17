@@ -1,0 +1,45 @@
+{
+  "file_name": "jstor-2465065.pdf",
+  "num_pages": 3,
+  "total_token_count": 2559,
+  "total_chunks": 27,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1632,
+        2112
+      ],
+      "token_count": 611,
+      "num_chunks": 7,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "token_count": 948,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "token_count": 1000,
+      "num_chunks": 10,
+      "num_images": 0
+    }
+  ]
+}

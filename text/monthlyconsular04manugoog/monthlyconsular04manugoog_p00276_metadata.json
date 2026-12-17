@@ -1,0 +1,33 @@
+{
+  "file_name": "monthlyconsular04manugoog.pdf",
+  "num_pages": 2,
+  "total_token_count": 290,
+  "total_chunks": 3,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1227,
+        1870
+      ],
+      "token_count": 76,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1227,
+        1870
+      ],
+      "token_count": 214,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

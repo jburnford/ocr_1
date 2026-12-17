@@ -1,0 +1,81 @@
+{
+  "file_name": "dli.venugopal.722.pdf",
+  "num_pages": 6,
+  "total_token_count": 5934,
+  "total_chunks": 43,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1859
+      ],
+      "token_count": 724,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1859
+      ],
+      "token_count": 391,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1859
+      ],
+      "token_count": 1515,
+      "num_chunks": 20,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1859
+      ],
+      "token_count": 1164,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1859
+      ],
+      "token_count": 1179,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1859
+      ],
+      "token_count": 961,
+      "num_chunks": 4,
+      "num_images": 0
+    }
+  ]
+}

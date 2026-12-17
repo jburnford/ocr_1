@@ -1,0 +1,57 @@
+{
+  "file_name": "india.history.resource.87001.pdf",
+  "num_pages": 4,
+  "total_token_count": 299,
+  "total_chunks": 4,
+  "total_images": 3,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1056,
+        1728
+      ],
+      "token_count": 48,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1056,
+        1728
+      ],
+      "token_count": 48,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1056,
+        1728
+      ],
+      "token_count": 61,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1760
+      ],
+      "token_count": 142,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

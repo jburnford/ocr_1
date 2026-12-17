@@ -1,0 +1,45 @@
+{
+  "file_name": "in.ernet.dli.2015.206825.pdf",
+  "num_pages": 3,
+  "total_token_count": 182,
+  "total_chunks": 4,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1161,
+        1588
+      ],
+      "token_count": 50,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1230,
+        1588
+      ],
+      "token_count": 48,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1605
+      ],
+      "token_count": 84,
+      "num_chunks": 2,
+      "num_images": 0
+    }
+  ]
+}
