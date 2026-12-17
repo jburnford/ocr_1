@@ -1,0 +1,105 @@
+{
+  "file_name": "museumeconomicb00this.pdf",
+  "num_pages": 8,
+  "total_token_count": 4923,
+  "total_chunks": 103,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1164,
+        1893
+      ],
+      "token_count": 982,
+      "num_chunks": 23,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1175,
+        1899
+      ],
+      "token_count": 1109,
+      "num_chunks": 25,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1179,
+        1893
+      ],
+      "token_count": 1086,
+      "num_chunks": 24,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1198,
+        1899
+      ],
+      "token_count": 1296,
+      "num_chunks": 29,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1180,
+        1897
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1186,
+        1899
+      ],
+      "token_count": 207,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1199,
+        1897
+      ],
+      "token_count": 185,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1193,
+        1946
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}

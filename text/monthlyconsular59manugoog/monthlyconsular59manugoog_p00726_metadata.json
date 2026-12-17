@@ -1,0 +1,33 @@
+{
+  "file_name": "monthlyconsular59manugoog.pdf",
+  "num_pages": 2,
+  "total_token_count": 78,
+  "total_chunks": 1,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2129,
+        3309
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1708,
+        2608
+      ],
+      "token_count": 49,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

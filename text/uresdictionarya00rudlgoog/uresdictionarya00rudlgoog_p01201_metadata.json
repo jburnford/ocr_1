@@ -1,0 +1,117 @@
+{
+  "file_name": "uresdictionarya00rudlgoog.pdf",
+  "num_pages": 9,
+  "total_token_count": 8208,
+  "total_chunks": 88,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1726
+      ],
+      "token_count": 1617,
+      "num_chunks": 10,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1726
+      ],
+      "token_count": 1990,
+      "num_chunks": 14,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1726
+      ],
+      "token_count": 1121,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1726
+      ],
+      "token_count": 1697,
+      "num_chunks": 22,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1726
+      ],
+      "token_count": 1346,
+      "num_chunks": 20,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1726
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1726
+      ],
+      "token_count": 169,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1726
+      ],
+      "token_count": 79,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1065,
+        1726
+      ],
+      "token_count": 149,
+      "num_chunks": 2,
+      "num_images": 1
+    }
+  ]
+}

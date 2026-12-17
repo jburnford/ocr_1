@@ -1,0 +1,105 @@
+{
+  "file_name": "reportsfromherma1869grea.pdf",
+  "num_pages": 8,
+  "total_token_count": 8515,
+  "total_chunks": 69,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1749
+      ],
+      "token_count": 2400,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1749
+      ],
+      "token_count": 1398,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1749
+      ],
+      "token_count": 1023,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1749
+      ],
+      "token_count": 1349,
+      "num_chunks": 14,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1749
+      ],
+      "token_count": 1762,
+      "num_chunks": 25,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1749
+      ],
+      "token_count": 348,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1749
+      ],
+      "token_count": 86,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1749
+      ],
+      "token_count": 149,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

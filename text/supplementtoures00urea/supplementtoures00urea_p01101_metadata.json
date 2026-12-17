@@ -1,0 +1,105 @@
+{
+  "file_name": "supplementtoures00urea.pdf",
+  "num_pages": 8,
+  "total_token_count": 3411,
+  "total_chunks": 27,
+  "total_images": 8,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1188,
+        1913
+      ],
+      "token_count": 1121,
+      "num_chunks": 8,
+      "num_images": 3
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1147,
+        1896
+      ],
+      "token_count": 1614,
+      "num_chunks": 11,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1188,
+        1913
+      ],
+      "token_count": 107,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1217,
+        1912
+      ],
+      "token_count": 127,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1140,
+        1880
+      ],
+      "token_count": 171,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1217,
+        1912
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1188,
+        1913
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1255,
+        1960
+      ],
+      "token_count": 213,
+      "num_chunks": 5,
+      "num_images": 1
+    }
+  ]
+}

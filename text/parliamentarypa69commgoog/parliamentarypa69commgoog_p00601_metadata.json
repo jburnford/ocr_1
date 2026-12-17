@@ -1,0 +1,117 @@
+{
+  "file_name": "parliamentarypa69commgoog.pdf",
+  "num_pages": 9,
+  "total_token_count": 4675,
+  "total_chunks": 78,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1789
+      ],
+      "token_count": 1465,
+      "num_chunks": 20,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1789
+      ],
+      "token_count": 742,
+      "num_chunks": 16,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1789
+      ],
+      "token_count": 1349,
+      "num_chunks": 20,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1789
+      ],
+      "token_count": 758,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1789
+      ],
+      "token_count": 76,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1789
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1789
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1789
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1789
+      ],
+      "token_count": 165,
+      "num_chunks": 4,
+      "num_images": 1
+    }
+  ]
+}

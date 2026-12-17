@@ -1,0 +1,81 @@
+{
+  "file_name": "usconsularrepor00manugoog.pdf",
+  "num_pages": 6,
+  "total_token_count": 1629,
+  "total_chunks": 16,
+  "total_images": 3,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1055,
+        1721
+      ],
+      "token_count": 987,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1055,
+        1721
+      ],
+      "token_count": 77,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1055,
+        1721
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1055,
+        1721
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1055,
+        1721
+      ],
+      "token_count": 276,
+      "num_chunks": 4,
+      "num_images": 2
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1055,
+        1721
+      ],
+      "token_count": 209,
+      "num_chunks": 2,
+      "num_images": 1
+    }
+  ]
+}

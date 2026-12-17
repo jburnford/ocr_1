@@ -1,0 +1,165 @@
+{
+  "file_name": "monthlyconsular43manugoog.pdf",
+  "num_pages": 13,
+  "total_token_count": 27219,
+  "total_chunks": 420,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 4595,
+      "num_chunks": 82,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 1515,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 1507,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 1537,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 4301,
+      "num_chunks": 90,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 4114,
+      "num_chunks": 89,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 2915,
+      "num_chunks": 47,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 1380,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 3955,
+      "num_chunks": 86,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 936,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3353
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1658,
+        2608
+      ],
+      "token_count": 386,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1658,
+        2608
+      ],
+      "token_count": 49,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

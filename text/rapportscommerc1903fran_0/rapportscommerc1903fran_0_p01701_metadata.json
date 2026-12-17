@@ -1,0 +1,57 @@
+{
+  "file_name": "rapportscommerc1903fran_0.pdf",
+  "num_pages": 4,
+  "total_token_count": 547,
+  "total_chunks": 6,
+  "total_images": 4,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1816
+      ],
+      "token_count": 104,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1816
+      ],
+      "token_count": 142,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1816
+      ],
+      "token_count": 160,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1123,
+        1737
+      ],
+      "token_count": 141,
+      "num_chunks": 3,
+      "num_images": 1
+    }
+  ]
+}

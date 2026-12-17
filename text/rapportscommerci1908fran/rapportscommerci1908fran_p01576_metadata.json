@@ -1,0 +1,45 @@
+{
+  "file_name": "rapportscommerci1908fran.pdf",
+  "num_pages": 3,
+  "total_token_count": 391,
+  "total_chunks": 5,
+  "total_images": 3,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1706
+      ],
+      "token_count": 124,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1706
+      ],
+      "token_count": 126,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1706
+      ],
+      "token_count": 141,
+      "num_chunks": 3,
+      "num_images": 1
+    }
+  ]
+}

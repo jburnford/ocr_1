@@ -1,0 +1,129 @@
+{
+  "file_name": "monthlyconsular39manugoog.pdf",
+  "num_pages": 10,
+  "total_token_count": 20059,
+  "total_chunks": 332,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2110,
+        3349
+      ],
+      "token_count": 1543,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        2110,
+        3349
+      ],
+      "token_count": 1724,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3351
+      ],
+      "token_count": 3887,
+      "num_chunks": 81,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3351
+      ],
+      "token_count": 3769,
+      "num_chunks": 93,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3351
+      ],
+      "token_count": 3828,
+      "num_chunks": 81,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        2121,
+        3351
+      ],
+      "token_count": 1663,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        2110,
+        3349
+      ],
+      "token_count": 3269,
+      "num_chunks": 55,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        2110,
+        3349
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1654,
+        2626
+      ],
+      "token_count": 298,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1654,
+        2626
+      ],
+      "token_count": 49,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

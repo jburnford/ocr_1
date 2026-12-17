@@ -1,0 +1,141 @@
+{
+  "file_name": "tropicalagricul01simmgoog.pdf",
+  "num_pages": 11,
+  "total_token_count": 16141,
+  "total_chunks": 57,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 1484,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 1594,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 1578,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 1615,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 2001,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 2160,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 1703,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 1705,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 1589,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 102,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1656
+      ],
+      "token_count": 610,
+      "num_chunks": 13,
+      "num_images": 1
+    }
+  ]
+}

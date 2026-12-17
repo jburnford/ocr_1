@@ -1,0 +1,129 @@
+{
+  "file_name": "supplementtoures01hunt.pdf",
+  "num_pages": 10,
+  "total_token_count": 24631,
+  "total_chunks": 183,
+  "total_images": 8,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2475,
+        1955
+      ],
+      "token_count": 2437,
+      "num_chunks": 23,
+      "num_images": 2
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        2475,
+        1960
+      ],
+      "token_count": 4473,
+      "num_chunks": 44,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        2480,
+        1955
+      ],
+      "token_count": 3017,
+      "num_chunks": 26,
+      "num_images": 1
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        2480,
+        1960
+      ],
+      "token_count": 5189,
+      "num_chunks": 23,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        2480,
+        1960
+      ],
+      "token_count": 2630,
+      "num_chunks": 17,
+      "num_images": 1
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        2480,
+        1955
+      ],
+      "token_count": 2648,
+      "num_chunks": 17,
+      "num_images": 2
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        2475,
+        1955
+      ],
+      "token_count": 1559,
+      "num_chunks": 11,
+      "num_images": 1
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        2536,
+        1982
+      ],
+      "token_count": 1554,
+      "num_chunks": 11,
+      "num_images": 1
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        2488,
+        1982
+      ],
+      "token_count": 1085,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        2107,
+        1699
+      ],
+      "token_count": 39,
+      "num_chunks": 1,
+      "num_images": 0
+    }
+  ]
+}

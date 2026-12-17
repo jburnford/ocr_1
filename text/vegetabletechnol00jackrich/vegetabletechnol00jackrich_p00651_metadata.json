@@ -1,0 +1,57 @@
+{
+  "file_name": "vegetabletechnol00jackrich.pdf",
+  "num_pages": 4,
+  "total_token_count": 808,
+  "total_chunks": 14,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1457
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1457
+      ],
+      "token_count": 540,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1457
+      ],
+      "token_count": 42,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1093,
+        1578
+      ],
+      "token_count": 197,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "file_name": "monthlyconsular33manugoog.pdf",
+  "num_pages": 9,
+  "total_token_count": 12192,
+  "total_chunks": 112,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        2137,
+        3349
+      ],
+      "token_count": 1285,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        2137,
+        3349
+      ],
+      "token_count": 3802,
+      "num_chunks": 81,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        2137,
+        3349
+      ],
+      "token_count": 1416,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        2137,
+        3349
+      ],
+      "token_count": 1394,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        2137,
+        3349
+      ],
+      "token_count": 1534,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        2137,
+        3349
+      ],
+      "token_count": 1658,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        2137,
+        3349
+      ],
+      "token_count": 702,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1666,
+        2604
+      ],
+      "token_count": 352,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1666,
+        2604
+      ],
+      "token_count": 49,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

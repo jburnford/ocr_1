@@ -1,0 +1,57 @@
+{
+  "file_name": "onstowageshipsa01stevgoog.pdf",
+  "num_pages": 4,
+  "total_token_count": 407,
+  "total_chunks": 4,
+  "total_images": 4,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1126,
+        1680
+      ],
+      "token_count": 80,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1126,
+        1680
+      ],
+      "token_count": 80,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1126,
+        1680
+      ],
+      "token_count": 97,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1126,
+        1680
+      ],
+      "token_count": 150,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}
