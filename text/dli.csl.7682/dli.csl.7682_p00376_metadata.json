@@ -1,0 +1,33 @@
+{
+  "file_name": "dli.csl.7682.pdf",
+  "num_pages": 2,
+  "total_token_count": 4226,
+  "total_chunks": 54,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1048,
+        1675
+      ],
+      "token_count": 2652,
+      "num_chunks": 31,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1048,
+        1675
+      ],
+      "token_count": 1574,
+      "num_chunks": 23,
+      "num_images": 1
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "file_name": "bub_gb_jjVy36WYZsgC.pdf",
+  "num_pages": 6,
+  "total_token_count": 10023,
+  "total_chunks": 104,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1688
+      ],
+      "token_count": 2085,
+      "num_chunks": 19,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1661
+      ],
+      "token_count": 2953,
+      "num_chunks": 33,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1698
+      ],
+      "token_count": 2593,
+      "num_chunks": 29,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1670
+      ],
+      "token_count": 2273,
+      "num_chunks": 22,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1688
+      ],
+      "token_count": 90,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1652
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}

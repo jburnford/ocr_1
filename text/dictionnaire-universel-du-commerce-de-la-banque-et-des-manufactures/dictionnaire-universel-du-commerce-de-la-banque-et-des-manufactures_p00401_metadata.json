@@ -1,0 +1,309 @@
+{
+  "file_name": "dictionnaire-universel-du-commerce-de-la-banque-et-des-manufactures.pdf",
+  "num_pages": 25,
+  "total_token_count": 69485,
+  "total_chunks": 595,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1121,
+        1816
+      ],
+      "token_count": 2551,
+      "num_chunks": 21,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1150,
+        1802
+      ],
+      "token_count": 2847,
+      "num_chunks": 28,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1110,
+        1821
+      ],
+      "token_count": 2516,
+      "num_chunks": 19,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1142,
+        1816
+      ],
+      "token_count": 3672,
+      "num_chunks": 36,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1120,
+        1838
+      ],
+      "token_count": 2640,
+      "num_chunks": 25,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1145,
+        1815
+      ],
+      "token_count": 2544,
+      "num_chunks": 22,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1117,
+        1822
+      ],
+      "token_count": 2455,
+      "num_chunks": 22,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1148,
+        1821
+      ],
+      "token_count": 2897,
+      "num_chunks": 28,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1129,
+        1816
+      ],
+      "token_count": 2653,
+      "num_chunks": 21,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1158,
+        1814
+      ],
+      "token_count": 2701,
+      "num_chunks": 24,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1099,
+        1817
+      ],
+      "token_count": 2720,
+      "num_chunks": 21,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1141,
+        1807
+      ],
+      "token_count": 2790,
+      "num_chunks": 23,
+      "num_images": 0
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1140,
+        1837
+      ],
+      "token_count": 2671,
+      "num_chunks": 20,
+      "num_images": 0
+    },
+    {
+      "page_num": 13,
+      "page_box": [
+        0,
+        0,
+        1159,
+        1810
+      ],
+      "token_count": 2728,
+      "num_chunks": 26,
+      "num_images": 0
+    },
+    {
+      "page_num": 14,
+      "page_box": [
+        0,
+        0,
+        1124,
+        1833
+      ],
+      "token_count": 2772,
+      "num_chunks": 28,
+      "num_images": 0
+    },
+    {
+      "page_num": 15,
+      "page_box": [
+        0,
+        0,
+        1152,
+        1814
+      ],
+      "token_count": 2794,
+      "num_chunks": 22,
+      "num_images": 0
+    },
+    {
+      "page_num": 16,
+      "page_box": [
+        0,
+        0,
+        1144,
+        1835
+      ],
+      "token_count": 2580,
+      "num_chunks": 20,
+      "num_images": 0
+    },
+    {
+      "page_num": 17,
+      "page_box": [
+        0,
+        0,
+        1152,
+        1808
+      ],
+      "token_count": 2832,
+      "num_chunks": 28,
+      "num_images": 0
+    },
+    {
+      "page_num": 18,
+      "page_box": [
+        0,
+        0,
+        1115,
+        1835
+      ],
+      "token_count": 2745,
+      "num_chunks": 22,
+      "num_images": 0
+    },
+    {
+      "page_num": 19,
+      "page_box": [
+        0,
+        0,
+        1156,
+        1817
+      ],
+      "token_count": 2938,
+      "num_chunks": 23,
+      "num_images": 0
+    },
+    {
+      "page_num": 20,
+      "page_box": [
+        0,
+        0,
+        1126,
+        1830
+      ],
+      "token_count": 3784,
+      "num_chunks": 27,
+      "num_images": 0
+    },
+    {
+      "page_num": 21,
+      "page_box": [
+        0,
+        0,
+        1156,
+        1816
+      ],
+      "token_count": 2747,
+      "num_chunks": 23,
+      "num_images": 0
+    },
+    {
+      "page_num": 22,
+      "page_box": [
+        0,
+        0,
+        1099,
+        1807
+      ],
+      "token_count": 2538,
+      "num_chunks": 23,
+      "num_images": 0
+    },
+    {
+      "page_num": 23,
+      "page_box": [
+        0,
+        0,
+        1154,
+        1821
+      ],
+      "token_count": 2790,
+      "num_chunks": 27,
+      "num_images": 0
+    },
+    {
+      "page_num": 24,
+      "page_box": [
+        0,
+        0,
+        1080,
+        1814
+      ],
+      "token_count": 2580,
+      "num_chunks": 16,
+      "num_images": 0
+    }
+  ]
+}

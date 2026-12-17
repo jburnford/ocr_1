@@ -1,0 +1,57 @@
+{
+  "file_name": "cihm_37764.pdf",
+  "num_pages": 4,
+  "total_token_count": 14353,
+  "total_chunks": 64,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1279,
+        1755
+      ],
+      "token_count": 2322,
+      "num_chunks": 14,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1279,
+        1755
+      ],
+      "token_count": 3035,
+      "num_chunks": 21,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1287,
+        1771
+      ],
+      "token_count": 6378,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1287,
+        1771
+      ],
+      "token_count": 2618,
+      "num_chunks": 16,
+      "num_images": 0
+    }
+  ]
+}

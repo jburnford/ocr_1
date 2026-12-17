@@ -1,0 +1,33 @@
+{
+  "file_name": "consularreports06labogoog.pdf",
+  "num_pages": 2,
+  "total_token_count": 244,
+  "total_chunks": 5,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1046,
+        1656
+      ],
+      "token_count": 156,
+      "num_chunks": 3,
+      "num_images": 2
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1046,
+        1656
+      ],
+      "token_count": 88,
+      "num_chunks": 2,
+      "num_images": 0
+    }
+  ]
+}

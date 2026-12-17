@@ -1,0 +1,45 @@
+{
+  "file_name": "dictionaryoftrad00simm.pdf",
+  "num_pages": 3,
+  "total_token_count": 367,
+  "total_chunks": 5,
+  "total_images": 3,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1574
+      ],
+      "token_count": 106,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1574
+      ],
+      "token_count": 129,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1574
+      ],
+      "token_count": 132,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

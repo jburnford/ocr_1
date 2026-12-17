@@ -1,0 +1,57 @@
+{
+  "file_name": "consularreports01unkngoog.pdf",
+  "num_pages": 4,
+  "total_token_count": 359,
+  "total_chunks": 5,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1054,
+        1662
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1054,
+        1662
+      ],
+      "token_count": 40,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1054,
+        1662
+      ],
+      "token_count": 80,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1054,
+        1662
+      ],
+      "token_count": 199,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

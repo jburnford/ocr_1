@@ -1,0 +1,33 @@
+{
+  "file_name": "dictionaryofusef00simm.pdf",
+  "num_pages": 2,
+  "total_token_count": 264,
+  "total_chunks": 4,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1634
+      ],
+      "token_count": 143,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1713
+      ],
+      "token_count": 121,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

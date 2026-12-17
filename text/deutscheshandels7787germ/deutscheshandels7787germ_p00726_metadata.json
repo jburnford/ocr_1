@@ -1,0 +1,165 @@
+{
+  "file_name": "deutscheshandels7787germ.pdf",
+  "num_pages": 13,
+  "total_token_count": 20841,
+  "total_chunks": 120,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1504,
+        1884
+      ],
+      "token_count": 2831,
+      "num_chunks": 14,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1494,
+        1884
+      ],
+      "token_count": 2335,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1504,
+        1884
+      ],
+      "token_count": 2214,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1494,
+        1884
+      ],
+      "token_count": 2429,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1504,
+        1884
+      ],
+      "token_count": 2443,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1494,
+        1884
+      ],
+      "token_count": 2224,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1504,
+        1884
+      ],
+      "token_count": 2440,
+      "num_chunks": 24,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1494,
+        1884
+      ],
+      "token_count": 2941,
+      "num_chunks": 26,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1504,
+        1884
+      ],
+      "token_count": 652,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1494,
+        1884
+      ],
+      "token_count": 133,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1504,
+        1884
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1494,
+        1884
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1612,
+        2050
+      ],
+      "token_count": 141,
+      "num_chunks": 3,
+      "num_images": 1
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "file_name": "biostor-54391.pdf",
+  "num_pages": 7,
+  "total_token_count": 5610,
+  "total_chunks": 69,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1710
+      ],
+      "token_count": 726,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1710
+      ],
+      "token_count": 727,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1710
+      ],
+      "token_count": 906,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1710
+      ],
+      "token_count": 777,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1710
+      ],
+      "token_count": 811,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1710
+      ],
+      "token_count": 951,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1710
+      ],
+      "token_count": 712,
+      "num_chunks": 9,
+      "num_images": 0
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "file_name": "dashandelsmuseum271oste.pdf",
+  "num_pages": 13,
+  "total_token_count": 27587,
+  "total_chunks": 236,
+  "total_images": 17,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 6752,
+      "num_chunks": 16,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 5336,
+      "num_chunks": 17,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 4336,
+      "num_chunks": 62,
+      "num_images": 2
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 4534,
+      "num_chunks": 53,
+      "num_images": 1
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 5603,
+      "num_chunks": 78,
+      "num_images": 6
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 106,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 104,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 104,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 104,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1907,
+        3075
+      ],
+      "token_count": 104,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1896,
+        3027
+      ],
+      "token_count": 198,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1896,
+        3027
+      ],
+      "token_count": 166,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1875,
+        2987
+      ],
+      "token_count": 140,
+      "num_chunks": 3,
+      "num_images": 1
+    }
+  ]
+}

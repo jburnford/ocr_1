@@ -1,0 +1,33 @@
+{
+  "file_name": "commercialproduc00simm_1.pdf",
+  "num_pages": 2,
+  "total_token_count": 290,
+  "total_chunks": 4,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1564
+      ],
+      "token_count": 154,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1047,
+        1520
+      ],
+      "token_count": 136,
+      "num_chunks": 3,
+      "num_images": 1
+    }
+  ]
+}

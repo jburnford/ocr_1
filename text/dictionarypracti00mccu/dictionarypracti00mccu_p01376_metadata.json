@@ -1,0 +1,45 @@
+{
+  "file_name": "dictionarypracti00mccu.pdf",
+  "num_pages": 3,
+  "total_token_count": 514,
+  "total_chunks": 3,
+  "total_images": 3,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1755
+      ],
+      "token_count": 176,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1755
+      ],
+      "token_count": 208,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1731
+      ],
+      "token_count": 130,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

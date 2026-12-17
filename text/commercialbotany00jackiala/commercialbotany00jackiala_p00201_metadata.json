@@ -1,0 +1,33 @@
+{
+  "file_name": "commercialbotany00jackiala.pdf",
+  "num_pages": 2,
+  "total_token_count": 249,
+  "total_chunks": 4,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1775
+      ],
+      "token_count": 131,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1629
+      ],
+      "token_count": 118,
+      "num_chunks": 1,
+      "num_images": 1
+    }
+  ]
+}

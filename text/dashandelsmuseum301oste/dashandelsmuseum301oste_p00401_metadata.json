@@ -1,0 +1,57 @@
+{
+  "file_name": "dashandelsmuseum301oste.pdf",
+  "num_pages": 4,
+  "total_token_count": 496,
+  "total_chunks": 6,
+  "total_images": 4,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1944,
+        3078
+      ],
+      "token_count": 106,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1944,
+        3078
+      ],
+      "token_count": 143,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1944,
+        3078
+      ],
+      "token_count": 107,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1944,
+        3078
+      ],
+      "token_count": 140,
+      "num_chunks": 3,
+      "num_images": 1
+    }
+  ]
+}

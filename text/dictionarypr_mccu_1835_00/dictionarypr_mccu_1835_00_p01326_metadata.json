@@ -1,0 +1,45 @@
+{
+  "file_name": "dictionarypr_mccu_1835_00.pdf",
+  "num_pages": 3,
+  "total_token_count": 368,
+  "total_chunks": 4,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1850,
+        2825
+      ],
+      "token_count": 161,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        2863
+      ],
+      "token_count": 52,
+      "num_chunks": 1,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        2043,
+        2712
+      ],
+      "token_count": 155,
+      "num_chunks": 2,
+      "num_images": 1
+    }
+  ]
+}

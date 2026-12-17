@@ -1,0 +1,33 @@
+{
+  "file_name": "dashandelsmuseum3240oste.pdf",
+  "num_pages": 2,
+  "total_token_count": 6855,
+  "total_chunks": 73,
+  "total_images": 4,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1470,
+        2323
+      ],
+      "token_count": 2385,
+      "num_chunks": 18,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1469,
+        2321
+      ],
+      "token_count": 4470,
+      "num_chunks": 55,
+      "num_images": 3
+    }
+  ]
+}

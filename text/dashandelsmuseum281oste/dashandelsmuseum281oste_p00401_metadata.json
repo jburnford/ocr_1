@@ -1,0 +1,105 @@
+{
+  "file_name": "dashandelsmuseum281oste.pdf",
+  "num_pages": 8,
+  "total_token_count": 12222,
+  "total_chunks": 214,
+  "total_images": 10,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1936,
+        3136
+      ],
+      "token_count": 5770,
+      "num_chunks": 100,
+      "num_images": 4
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1936,
+        3136
+      ],
+      "token_count": 5944,
+      "num_chunks": 108,
+      "num_images": 2
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1936,
+        3136
+      ],
+      "token_count": 107,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1936,
+        3136
+      ],
+      "token_count": 107,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1936,
+        3136
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1936,
+        3136
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1936,
+        3136
+      ],
+      "token_count": 104,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1936,
+        3136
+      ],
+      "token_count": 132,
+      "num_chunks": 3,
+      "num_images": 1
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "file_name": "biostor-90258.pdf",
+  "num_pages": 2,
+  "total_token_count": 2122,
+  "total_chunks": 19,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1747
+      ],
+      "token_count": 1164,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1024,
+        1747
+      ],
+      "token_count": 958,
+      "num_chunks": 8,
+      "num_images": 0
+    }
+  ]
+}
