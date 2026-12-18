@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Most of this text is dedicated to the public domain (CC0 1.0); a few volumes keep their scans' licences (CC BY-NC 4.0, CC BY-NC 3.0, OGL 3.0; see LICENSES.md). Please cite the printed works by volume and page, and this release by its DOI."
 title: "Global Ghost Acres OCR 1: machine-read text of historical trade, industry and census sources"
 type: dataset
-version: "1.1.0"
+version: "1.1.1"
 authors:
   - family-names: Clifford
     given-names: Jim

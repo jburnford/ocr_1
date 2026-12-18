@@ -38,6 +38,9 @@ number, a Leicester Historical Directories item. Follow `source_url` to the scan
   Archive dates some serial volumes by the first year of the run (1847 for every *Deutsches Handels-Archiv*);
   where the item's volume field gives a later year, that year is used, and `metadata_source` says so. Nine
   volumes of *Das Handels-Museum* remain undated.
+- **1.1.1** (December 2026): removes two entries listed as released by mistake. Their OCR folders were empty, so
+  they never had text: *Twelfth Census of the United States, 1900*, vol. 6 (scan file part 3) and vol. 8 (scan file
+  part 2). They are now in `manifest/excluded.tsv`. 1,194 volumes released.
 
 ## Status values
 

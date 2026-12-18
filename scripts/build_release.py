@@ -137,7 +137,7 @@ for d in sorted(OCR.iterdir()):
         for p in sorted(d.iterdir()):
             if p.is_dir() and not p.name.startswith("_") and re.sub(r"_p\d{5}$", "", p.name) not in SKIP:
                 items.append((re.sub(r"_p\d{5}$", "", p.name), p.name, p, d.name, CONFIG_NARVAL))
-    else:
+    elif d.name not in SKIP:
         items.append((d.name, d.name, d, "volumes", CONFIG_TRILLIUM))
 
 def pages_of(folder):
@@ -163,6 +163,9 @@ for vol, tag, folder, group, config in items:
     rights = RIGHTS.get(vol, "open")
     released = rights in RELEASED
     mds = md_of(folder)
+    if not mds:  # an OCR folder with no text (1.1.1: two census parts were listed by mistake)
+        print(f"skipped {tag}: no .md output", file=sys.stderr)
+        continue
     chars = sum(p.stat().st_size for p in mds)
     mtime = max((p.stat().st_mtime for p in mds), default=0)
     npages = pages_of(folder)
